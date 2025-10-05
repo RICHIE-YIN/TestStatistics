@@ -10,7 +10,7 @@ public class TestStatistics {
         int arr[] = new int[numbers.length];
         int max = numbers[0];
         int min = numbers[0];
-        double average;
+        double median;
         int addedNumbers = 0;
 
         for(i = 0; i < numbers.length; i++) {
@@ -25,17 +25,14 @@ public class TestStatistics {
 
         }
 
-//        for(int test : arr) {
-//            System.out.println(test);
-//        }
-
-        average = addedNumbers / numbers.length;
-        System.out.println("Average: " + average);
-
+        if (arr.length % 2 == 0) {
+            median = (arr[arr.length / 2] + arr[arr.length / 2 - 1]) / 2;
+        } else {
+            median = arr[arr.length / 2];
+        }
 
         System.out.println("Max: " + max);
-
         System.out.println("Min: " + min);
-
+        System.out.println("Median: " + median);
     }
 }
